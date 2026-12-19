@@ -1,0 +1,16 @@
+<Window x:Class="CrystalVisuals.AccountDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавить аккаунт" Height="250" Width="420" WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize" Background="#100D1D">
+    <StackPanel Margin="24">
+        <TextBlock Text="Добавить профиль" Foreground="#F5F1FF" FontSize="22" FontWeight="Bold"/>
+        <TextBlock Text="Пока доступен локальный ник; вход Microsoft подключим отдельно." Foreground="#AAA2C5" TextWrapping="Wrap" Margin="0,8,0,16"/>
+        <TextBlock Text="Игровой ник" Foreground="#F5F1FF" Margin="0,0,0,6"/>
+        <TextBox x:Name="NameBox" Height="34" Padding="8" Background="#211A36" Foreground="#171126"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,18,0,0">
+            <Button Content="Отмена" Click="Cancel_Click" Margin="0,0,8,0"/>
+            <Button Content="Добавить" Background="#7848E8" Click="Add_Click"/>
+        </StackPanel>
+    </StackPanel>
+</Window>
